@@ -1,0 +1,146 @@
+{% extends "./base.html" %}
+
+{% block title %}Bosh sahifa - SmartEdu{% endblock %}
+
+{% block body %}
+    <section id="home" class="pt-28 pb-16 md:pt-36 md:pb-24 overflow-hidden relative">
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 rounded-full bg-blue-100 blur-3xl opacity-50 -z-10"></div>
+        <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-80 h-80 rounded-full bg-orange-100 blur-3xl opacity-50 -z-10"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="max-w-2xl">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 text-primary text-sm font-semibold mb-6 border border-blue-100">
+                        <span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+                        Qabul davom etmoqda
+                    </div>
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-dark leading-tight mb-6">
+                        Kelajagingizni biz bilan <span class="text-primary">zamonaviy</span> kasblarda quring
+                    </h1>
+                    <p class="text-lg text-slate-600 mb-8 leading-relaxed">
+                        SmartEdu markazida dasturlash, dizayn va xorijiy tillarni amaliyotga asoslangan holda, kuchli mutaxassislardan o'rganing. Kelajak sari birinchi qadamni hoziroq tashlang!
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#courses" class="flex justify-center items-center gap-2 bg-primary hover:bg-blue-800 text-white px-8 py-3.5 rounded-xl font-semibold transition-all shadow-lg shadow-blue-500/30">
+                            Kurslarni ko'rish <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                    
+                    <div class="grid grid-cols-3 gap-6 mt-12 pt-8 border-t border-slate-200">
+                        <div>
+                            <div class="text-2xl font-bold text-dark">15+</div>
+                            <div class="text-sm text-slate-500">Zamonaviy kurslar</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl font-bold text-dark">5000+</div>
+                            <div class="text-sm text-slate-500">Bitiruvchilar</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl font-bold text-dark">95%</div>
+                            <div class="text-sm text-slate-500">Ishga joylashish</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative hidden lg:block">
+                    <div class="absolute inset-0 bg-gradient-to-tr from-blue-600 to-blue-400 rounded-3xl transform rotate-3 opacity-20"></div>
+                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1000&auto=format&fit=crop" 
+                         alt="Students learning" 
+                         class="relative rounded-3xl shadow-2xl object-cover h-[500px] w-full transform -rotate-2 hover:rotate-0 transition-transform duration-500">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-dark mb-4">Nega aynan SmartEdu?</h2>
+                <p class="text-slate-600 text-lg">Biz an'anaviy yodlash usullaridan voz kechib, to'liq amaliyot va natijaga yo'naltirilgan ta'limni taklif etamiz.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-slate-50 rounded-2xl p-8 hover:shadow-xl transition-shadow border border-slate-100 group">
+                    <div class="w-16 h-16 bg-blue-100 text-primary rounded-2xl flex items-center justify-center mb-6">
+                        <i data-lucide="users" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dark mb-3">Malakali Ustozlar</h3>
+                    <p class="text-slate-600 mb-6 leading-relaxed">Katta tajribaga ega, hozirda Top kompaniyalarda ishlayotgan mutaxassislardan dars oling.</p>
+                </div>
+
+                <div class="bg-slate-50 rounded-2xl p-8 hover:shadow-xl transition-shadow border border-slate-100 group">
+                    <div class="w-16 h-16 bg-orange-100 text-secondary rounded-2xl flex items-center justify-center mb-6">
+                        <i data-lucide="monitor-play" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dark mb-3">100% Amaliyot</h3>
+                    <p class="text-slate-600 mb-6 leading-relaxed">Darslarning asosiy qismi amaliy loyihalar ustida ishlash bilan o'tadi. O'z portfolio'ingizni yarating.</p>
+                </div>
+
+                <div class="bg-dark rounded-2xl p-8 hover:shadow-xl transition-shadow relative overflow-hidden group">
+                    <div class="w-16 h-16 bg-white/10 text-white rounded-2xl flex items-center justify-center mb-6 relative z-10">
+                        <i data-lucide="award" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3 relative z-10">Sertifikat va Karyera</h3>
+                    <p class="text-slate-300 mb-6 leading-relaxed relative z-10">
+                        Kurs yakunida rasmiy sertifikat beriladi va HR mutaxassislarimiz ish topishingizga yaqindan yordam beradi.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="courses" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-dark mb-12">Top Yo'nalishlar</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow border border-slate-100 group">
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=800&auto=format&fit=crop" alt="Web Development" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute top-4 left-4 bg-primary text-white text-xs font-bold px-3 py-1 rounded-full">IT / Dasturlash</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-dark mb-2">Full-Stack Web Dasturlash</h3>
+                        <p class="text-slate-500 text-sm mb-4">Python, Django, HTML, CSS, JavaScript texnologiyalarini 0 dan o'rganing.</p>
+                        
+                        <div class="flex items-center justify-between pt-4 border-t border-slate-100">
+                            <span class="text-sm font-semibold text-slate-700 flex items-center gap-1"><i data-lucide="clock" class="w-4 h-4 text-secondary"></i> 6 oy</span>
+                            <span class="text-sm font-semibold text-slate-700 flex items-center gap-1"><i data-lucide="calendar-days" class="w-4 h-4 text-primary"></i> Haftada 3 kun</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow border border-slate-100 group">
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1546410531-ef4ce3efc360?q=80&w=800&auto=format&fit=crop" alt="English IELTS" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute top-4 left-4 bg-secondary text-white text-xs font-bold px-3 py-1 rounded-full">Xorijiy tillar</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-dark mb-2">Intensiv IELTS (7.0+)</h3>
+                        <p class="text-slate-500 text-sm mb-4">Chet el nufuzli universitetlariga kirish uchun xalqaro darajadagi tayyorgarlik.</p>
+                        
+                        <div class="flex items-center justify-between pt-4 border-t border-slate-100">
+                            <span class="text-sm font-semibold text-slate-700 flex items-center gap-1"><i data-lucide="clock" class="w-4 h-4 text-secondary"></i> 4 oy</span>
+                            <span class="text-sm font-semibold text-slate-700 flex items-center gap-1"><i data-lucide="calendar-days" class="w-4 h-4 text-primary"></i> Haftada 3 kun</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow border border-slate-100 group">
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?q=80&w=800&auto=format&fit=crop" alt="Graphic Design" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-dark mb-2">Zamonaviy Grafik Dizayn</h3>
+                        <p class="text-slate-500 text-sm mb-4">Adobe Photoshop, Illustrator va Figma dasturlarida professional dizayn yaratish.</p>
+                        
+                        <div class="flex items-center justify-between pt-4 border-t border-slate-100">
+                            <span class="text-sm font-semibold text-slate-700 flex items-center gap-1"><i data-lucide="clock" class="w-4 h-4 text-secondary"></i> 5 oy</span>
+                            <span class="text-sm font-semibold text-slate-700 flex items-center gap-1"><i data-lucide="calendar-days" class="w-4 h-4 text-primary"></i> Haftada 3 kun</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+{% endblock %}

@@ -1,0 +1,106 @@
+{% extends "./base.html" %}
+
+{% block title %}Kompaniya haqida - GadgetsMarket{% endblock %}
+
+{% block body %}
+    <section class="pt-32 pb-16 md:pt-40 md:pb-20 bg-slate-900 relative overflow-hidden">
+        <div class="absolute inset-0 bg-primary/20"></div>
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 rounded-full bg-blue-500 blur-3xl opacity-20"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-white text-sm font-semibold mb-6 border border-white/20 backdrop-blur-sm">
+                <i data-lucide="info" class="w-4 h-4"></i>
+                Kompaniya haqida
+            </div>
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-white leading-tight mb-6">
+                GadgetsMarket – Texnologiyalar olamidagi <span class="text-secondary">hamrohingiz</span>
+            </h1>
+            <p class="text-lg text-slate-300 max-w-2xl mx-auto leading-relaxed">
+                Biz eng sifatli gadjetlarni yetkazib berish, ularga sifatli xizmat ko'rsatish va mijozlarimizning texnologik ehtiyojlarini qondirish bo'yicha O'zbekistonda yetakchilardanmiz.
+            </p>
+        </div>
+    </section>
+
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                
+                <div class="relative">
+                    <div class="absolute inset-0 bg-gradient-to-tr from-blue-400 to-blue-200 rounded-3xl transform -rotate-3 opacity-30"></div>
+                    
+                    <div class="relative rounded-3xl shadow-2xl h-[450px] w-full transform rotate-2 hover:rotate-0 transition-transform duration-500 bg-gradient-to-br from-slate-800 to-slate-900 flex flex-col items-center justify-center border border-slate-700 overflow-hidden">
+                        <div class="absolute top-0 right-0 w-64 h-64 bg-primary rounded-full blur-3xl opacity-20"></div>
+                        <div class="absolute bottom-0 left-0 w-64 h-64 bg-secondary rounded-full blur-3xl opacity-20"></div>
+                        
+                        <div class="relative z-10 text-center px-6">
+                            <div class="w-24 h-24 mx-auto bg-white/10 rounded-2xl flex items-center justify-center mb-6 border border-white/20 backdrop-blur-sm shadow-xl">
+                                <i data-lucide="smartphone" class="w-12 h-12 text-white"></i>
+                            </div>
+                            <h3 class="text-3xl font-bold text-white mb-2">GadgetsMarket</h3>
+                            <p class="text-blue-200 font-medium">Elektronika do'koni</p>
+                        </div>
+                    </div>
+                    
+                    <div class="absolute -bottom-6 -right-6 bg-primary p-6 rounded-2xl shadow-xl text-white hidden md:block z-20 border border-blue-400/30">
+                        <div class="text-4xl font-extrabold text-white mb-1">5+</div>
+                        <div class="text-sm text-blue-100 font-medium">Yillik mukammal<br>tajriba</div>
+                    </div>
+                </div>
+
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold text-dark mb-6">Nega aynan biz?</h2>
+                    <p class="text-slate-600 mb-6 leading-relaxed text-lg">
+                        GadgetsMarket shunchaki do'kon emas. Bu yerda siz barcha global brendlarning (Apple, Samsung, Xiaomi, HP, Asus va boshqalar) rasmiy va kafolatlangan mahsulotlarini topasiz.
+                    </p>
+                    <p class="text-slate-600 mb-8 leading-relaxed text-lg">
+                        Maqsadimiz - har bir mijozga o'zi uchun eng mos qurilmani tanlashda yordam berish va xariddan keyin ham doimiy texnik ko'mak ko'rsatishdir.
+                    </p>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0 w-12 h-12 bg-blue-100 text-primary rounded-xl flex items-center justify-center">
+                                <i data-lucide="shield-check" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-dark text-lg mb-1">Kafolat</h4>
+                                <p class="text-slate-500 text-sm">Barcha mahsulotlarga rasmiy zavod kafolati beriladi.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0 w-12 h-12 bg-orange-100 text-secondary rounded-xl flex items-center justify-center">
+                                <i data-lucide="truck" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-dark text-lg mb-1">Yetkazib berish</h4>
+                                <p class="text-slate-500 text-sm">O'zbekiston bo'ylab tezkor va xavfsiz yetkazib berish.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-slate-50 border-y border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div class="p-6">
+                    <div class="text-4xl md:text-5xl font-extrabold text-primary mb-2">50K+</div>
+                    <div class="text-slate-600 font-medium">Sotilgan gadjetlar</div>
+                </div>
+                <div class="p-6">
+                    <div class="text-4xl md:text-5xl font-extrabold text-primary mb-2">25K+</div>
+                    <div class="text-slate-600 font-medium">Mamnun mijozlar</div>
+                </div>
+                <div class="p-6">
+                    <div class="text-4xl md:text-5xl font-extrabold text-primary mb-2">30+</div>
+                    <div class="text-slate-600 font-medium">Malakali mutaxassislar</div>
+                </div>
+                <div class="p-6">
+                    <div class="text-4xl md:text-5xl font-extrabold text-primary mb-2">24/7</div>
+                    <div class="text-slate-600 font-medium">Qo'llab-quvvatlash</div>
+                </div>
+            </div>
+        </div>
+    </section>
+{% endblock %}
